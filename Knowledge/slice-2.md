@@ -1,1 +1,1 @@
-the close waits for its comment
+a body of its own
