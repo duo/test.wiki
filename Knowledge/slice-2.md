@@ -1,1 +1,1 @@
-another writer 1
+the close waits for its comment
