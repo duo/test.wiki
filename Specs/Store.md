@@ -1,1 +1,1 @@
-the store holds one file
+the store holds two files
